@@ -1,4 +1,4 @@
-# Welcome to the Integer_Computershop_Management_Solution wiki!
+# Welcome to the Integer Computer Shop Management Solution wiki!
 ### tools 
 Laravel, sublime text , selenium , laravel-testing , bootstrap
 ### Motivation
